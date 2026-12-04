@@ -1,30 +1,27 @@
-# iKey AI v2.0 — Açık Kaynak iOS Hissiyatlı Yapay Zeka Android Klavyesi
+# iKey AI v2.1 — Açık Kaynak iOS Hissiyatlı Yapay Zeka Android Klavyesi
 
 **iKey AI**, iOS klavyesinin tuş geometrisini, büyüme balonunu (pop-up), uzun basma aksan menüsünü ve Taptic titreşim hissiyatını Android'e getiren; **Gemini**, **Groq (LLM + Whisper Sesle Yazma/Çeviri)** ve **Çevrimdışı (ML Kit)** motorlarını tek çubukta birleştiren açık kaynaklı (MIT) Android klavyesidir.
 
-## v2.0 Özellikleri
+## v2.1 Yenilikleri & Özellikler
 
 ### iOS Klavye & Kişiselleştirme
+- **Sabit Üst Kelime Öneri & Yazım Düzeltme Şeridi**: iOS gibi sabit duran, anlık yazım düzeltme (`herkez → ✓ herkes`), Türkçe karakter eşleştirme (`gorus → görüşürüz`), sonraki kelime tahmini ve tek dokunuşla kapat/aç (`✕` / `💡`).
 - **iOS Türkçe Q & English QWERTY**: Doğru Türkçe büyük harf (`i → İ`, `ı → I`), `123`/`#+=` sembol sayfaları, uzun basma aksan şeridi.
-- **Taptic Titreşim Kontrolü**: Klavye üst çubuğundan tek dokunuşla aç/kapa (`📳`/`🔕`) + Ayarlardan **Hafif / Orta / Güçlü** şiddet seçimi.
+- **🖼️ Çıkartma (Sticker) Sistemi & Online Galeri**: 12 hazır çıkartma + galeriden/yazıdan özel çıkartma + **Online Çıkartma Galerisinde Arama** (anahtarsız şeffaf PNG galerisi + isteğe bağlı GIPHY Stickers). WhatsApp, Telegram, Instagram destekli.
+- **💻 KDE Connect Bilgisayara Gönder**: Yazdığınız metni (üst çubuktan) veya **📋 Pano Geçmişi** içindeki herhangi bir kaydı tek dokunuşla KDE Connect üzerinden bilgisayarınıza gönderin (uzun basma: sessiz pano eşzamanlama).
+- **🔄 GitHub Otomatik Güncelleme**: Yeni bir GitHub sürümü yayınlandığında uygulama otomatik algılar, APK'yı indirir ve tek dokunuşla kurulumu başlatır.
+- **Taptic Titreşim Kontrolü**: Klavyeden tek dokunuşla aç/kapa (`📳`/`🔕`) + Ayarlardan **Hafif / Orta / Güçlü** şiddet.
 - **Temalar & Boyut**: **Material You (Android 12+ Dinamik Renk)**, Sistem, iOS Açık, iOS Koyu ve **Kompakt / Normal / Büyük** klavye yüksekliği.
-- **Tek El Modu (`✋`)**: Sol/Sağ yaslama ve tek dokunuşla tam genişliğe dönüş.
-- **Boşluk Tuşu Trackpad** & **Metin Düzenleme Paneli (`✂️`)**: Ok tuşları, `Seç` modu, `Tümü`, `Kes`, `Kopyala`, `Yapıştır`.
-- **iOS Emoji Seçici (`😀`)**: Son kullanılanlar + kategorili emoji ızgarası.
-- **Pano Yöneticisi (`📋`)**: Kopyalama geçmişi, sabitlenen öğeler (`📌`), tek dokunuşla yapıştırma.
-- **Kelime Öneri Şeridi & Hızlı Metin Kısayolları (Snippets)**: Kişisel sözlük öğrenme + `@@`, `slm`, `iban` gibi kısayolları boşlukta otomatik açma.
-- **Gizlilik Koruması (`🔒`)**: Şifre alanlarında AI çubuğu, pano kaydı ve kelime öğrenme otomatik olarak devre dışı kalır.
+- **Tek El Modu (`✋`)**, **Boşluk Tuşu Trackpad**, **Metin Düzenleme Paneli (`✂️`)**, **iOS Emoji Seçici (`😀`)**, **Pano Yöneticisi (`📋`)**, **Hızlı Metin Kısayolları (Snippets)**, **Gizlilik Koruması (`🔒`)** ve **`⚙️ Ayarlar`** kısayolu.
 
 ### Yapay Zeka Araçları
 - **3 Motor Arasında Anlık Geçiş**: `✦ Gemini` (Ücretsiz API) • `⚡ Groq` (Ücretsiz Hızlı API + 404 otomatik model keşfi) • `✈ Çevrimdışı` (Google ML Kit TR↔EN + yerel yazım düzeltme).
 - **🎤 Groq Whisper Sesle Yazma & Sesli Çeviri**: Konuşarak doğrudan yazın (**✓ Yaz**) veya Türkçe konuşup anında İngilizce yazdırın (**🌐 EN Çevir**).
 - **🌐 Çevir**, **✓ Düzelt**, **🎭 Ton** (`Resmi`, `Samimi`, `Profesyonel`, `Kısa & Öz`, `Akıcı EN/TR`), **✨ Özel AI** (kayıtlı şablonlarla) ve **↩ Geri Al**.
-- **Canlı Model Seçici**: Ayarlardan Gemini/Groq modellerini açılır menüden seçin veya Groq hesabınızdaki güncel modelleri tek dokunuşla yenileyin.
 
 ## Kurulum (APK)
-1. [Releases](../../releases/latest) sayfasından `iKeyAI-v2.0.0.apk` dosyasını indirip kurun.
-2. **iKey AI** uygulamasını açın → **1. Etkinleştir** → **2. Varsayılan Seç** → (İsteğe bağlı) **Mikrofon İzni Ver**.
-3. Ücretsiz [Google AI Studio](https://aistudio.google.com/apikey) veya [Groq Console](https://console.groq.com/keys) API anahtarınızı ekleyin ya da çevrimdışı TR↔EN paketini indirin.
+1. [Releases](../../releases/latest) sayfasından `iKeyAI-v2.1.0.apk` dosyasını indirip kurun.
+2. Sonraki sürümler uygulama içindeki **GitHub Güncelleme** kartından otomatik olarak bildirilip tek dokunuşla güncellenebilir.
 
 ## Kaynaktan Derleme
 ```bash
