@@ -1,10 +1,11 @@
-# iKey AI v2.1 — Açık Kaynak iOS Hissiyatlı Yapay Zeka Android Klavyesi
+# iKey AI v2.2 — Açık Kaynak iOS Hissiyatlı Yapay Zeka Android Klavyesi
 
 **iKey AI**, iOS klavyesinin tuş geometrisini, büyüme balonunu (pop-up), uzun basma aksan menüsünü ve Taptic titreşim hissiyatını Android'e getiren; **Gemini**, **Groq (LLM + Whisper Sesle Yazma/Çeviri)** ve **Çevrimdışı (ML Kit)** motorlarını tek çubukta birleştiren açık kaynaklı (MIT) Android klavyesidir.
 
-## v2.1 Yenilikleri & Özellikler
+## v2.2 Yenilikleri & Özellikler
 
 ### iOS Klavye & Kişiselleştirme
+- **Kaydırarak Yazma (QuickPath / Swipe)**: iOS mavi akıcı kaydırma izi, Türkçe/İngilizce akıllı kelime çözümleyici, üst şeritte anlık alternatif değişimi ve tek Backspace ile kelime geri silme.
 - **Sabit Üst Kelime Öneri & Yazım Düzeltme Şeridi**: iOS gibi sabit duran, anlık yazım düzeltme (`herkez → ✓ herkes`), Türkçe karakter eşleştirme (`gorus → görüşürüz`), sonraki kelime tahmini ve tek dokunuşla kapat/aç (`✕` / `💡`).
 - **iOS Türkçe Q & English QWERTY**: Doğru Türkçe büyük harf (`i → İ`, `ı → I`), `123`/`#+=` sembol sayfaları, uzun basma aksan şeridi.
 - **🖼️ Çıkartma (Sticker) Sistemi & Online Galeri**: 12 hazır çıkartma + galeriden/yazıdan özel çıkartma + **Online Çıkartma Galerisinde Arama** (anahtarsız şeffaf PNG galerisi + isteğe bağlı GIPHY Stickers). WhatsApp, Telegram, Instagram destekli.
@@ -20,7 +21,7 @@
 - **🌐 Çevir**, **✓ Düzelt**, **🎭 Ton** (`Resmi`, `Samimi`, `Profesyonel`, `Kısa & Öz`, `Akıcı EN/TR`), **✨ Özel AI** (kayıtlı şablonlarla) ve **↩ Geri Al**.
 
 ## Kurulum (APK)
-1. [Releases](../../releases/latest) sayfasından `iKeyAI-v2.1.0.apk` dosyasını indirip kurun.
+1. [Releases](../../releases/latest) sayfasından `iKeyAI-v2.2.0.apk` dosyasını indirip kurun.
 2. Sonraki sürümler uygulama içindeki **GitHub Güncelleme** kartından otomatik olarak bildirilip tek dokunuşla güncellenebilir.
 
 ## Kaynaktan Derleme
